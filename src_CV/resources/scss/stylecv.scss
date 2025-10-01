@@ -1,0 +1,172 @@
+@use "sass:color";
+
+// --- BIẾN SỐ & CÀI ĐẶT ---
+$font-family: 'Inter', sans-serif;
+$color-dark-bg: #2c3e50;
+$color-light-bg: #ffffff;
+$color-accent: #3498db;
+$color-text-light: #ecf0f1;
+$color-text-dark: #34495e;
+$color-border: #e0e0e0;
+
+// --- RESET & STYLE CƠ BẢN ---
+body {
+    font-family: $font-family;
+    background-color: #f4f4f4;
+    color: $color-text-dark;
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+// --- BỐ CỤC CHÍNH ---
+.cv-container-split {
+    max-width: 960px;
+    margin: 40px auto;
+    background: $color-light-bg;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+// --- HEADER ---
+.cv-header-split {
+    background-color: $color-light-bg;
+    padding: 30px 40px;
+    text-align: center;
+    border-bottom: 2px solid $color-border;
+    
+    h1 {
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin: 0;
+    }
+    h2 {
+        font-size: 1.25rem;
+        font-weight: 500;
+        color: $color-accent;
+        margin: 5px 0 15px 0;
+    }
+    .summary {
+        font-style: italic;
+        color: darken($color-text-dark, 15%);
+        max-width: 600px;
+        margin: 0 auto;
+    }
+}
+
+// --- THÂN CV (2 CỘT) ---
+.cv-body-split {
+    display: flex;
+}
+
+// --- CỘT BÊN TRÁI ---
+.left-column-split {
+    flex: 0 0 320px;
+    background-color: $color-dark-bg;
+    color: $color-text-light;
+    padding: 30px;
+
+    .avatar-container-split {
+        text-align: center;
+        margin-bottom: 30px;
+        img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 5px solid $color-accent;
+            object-fit: cover;
+        }
+    }
+
+    .info-section-split {
+        margin-bottom: 30px;
+        h3 {
+            font-size: 1.2rem;
+            color: $color-accent;
+            border-bottom: 2px solid $color-accent;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+            li {
+                display: flex;
+                align-items: center;
+                margin-bottom: 15px;
+                i {
+                    width: 25px;
+                    color: $color-accent;
+                    font-size: 1.1rem;
+                }
+            }
+        }
+        .hobbies li {
+            margin-bottom: 10px;
+        }
+    }
+    
+    .skill-item {
+        margin-bottom: 15px;
+        p { margin-bottom: 8px; }
+    }
+    .progress-bar-bg {
+        height: 10px;
+        background-color: lighten($color-dark-bg, 10%);
+        border-radius: 5px;
+    }
+    .progress-bar-fill {
+        height: 100%;
+        background-color: $color-accent;
+        border-radius: 5px;
+    }
+}
+
+// --- CỘT BÊN PHẢI ---
+.right-column-split {
+    flex: 1;
+    padding: 40px;
+
+    .main-section-split {
+        margin-bottom: 35px;
+        h2 {
+            font-size: 1.5rem;
+            color: $color-accent;
+            text-transform: uppercase;
+            border-bottom: 2px solid $color-border;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+    }
+
+    .experience-item-split {
+        margin-bottom: 20px;
+        .title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin: 0;
+        }
+        .company {
+            font-weight: 500;
+            color: darken($color-text-dark, 20%);
+            margin-bottom: 10px;
+        }
+        ul {
+            padding-left: 20px;
+            margin-top: 5px;
+            li { margin-bottom: 5px; }
+        }
+    }
+}
+
+// --- RESPONSIVE ---
+@media (max-width: 992px) {
+    .cv-body-split {
+        flex-direction: column;
+    }
+    .left-column-split {
+        flex: 1;
+    }
+}
+

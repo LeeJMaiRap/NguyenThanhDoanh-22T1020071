@@ -1,0 +1,30 @@
+{
+  "name": "nguyenthanhdoanh-22t1020071",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon --inspect src_CV/index.js",
+    "watch": "sass --watch src_CV/resources/scss/stylecv.scss src_CV/public/css/stylecv.css",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LeeJMaiRap/NguyenThanhDoanh-22T1020071.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/LeeJMaiRap/NguyenThanhDoanh-22T1020071/issues"
+  },
+  "homepage": "https://github.com/LeeJMaiRap/NguyenThanhDoanh-22T1020071#readme",
+  "dependencies": {
+    "express": "^5.1.0",
+    "express-handlebars": "^8.0.3"
+  },
+  "devDependencies": {
+    "morgan": "^1.10.1",
+    "nodemon": "^3.1.10",
+    "sass": "^1.93.2"
+  }
+}
